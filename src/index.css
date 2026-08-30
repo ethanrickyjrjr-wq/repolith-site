@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0d14;
+  --color-bg-2: #0f131d;
+  --color-bg-3: #171c2c;
+  --color-line: #222a3c;
+  --color-line-2: #2e3750;
+  --color-ink: #e9edf6;
+  --color-ink-2: #a6afc5;
+  --color-ink-3: #6e7892;
+  --color-violet: #8b6cff;
+  --color-blue: #5b8def;
+  --color-teal: #36d6c3;
+  --color-deny: #ff6b7a;
+  --color-ok: #5fd88a;
+  --color-amber: #f5c26b;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+html { color-scheme: dark; scroll-behavior: smooth; }
+body { background: var(--color-bg); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in oklab, var(--color-blue) 45%, transparent); }
+
+.term { font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.55; }
+.term .k { color: var(--color-teal); }
+.term .d { color: var(--color-deny); }
+.term .g { color: var(--color-ok); }
+.term .m { color: var(--color-ink-3); }
+.term .p { color: var(--color-violet); }
+.term .a { color: var(--color-amber); }
+.term .b { color: var(--color-blue); }
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 100%);
+}
+.glow { background: radial-gradient(60% 50% at 50% 0%, color-mix(in oklab, var(--color-violet) 22%, transparent), transparent 70%); }

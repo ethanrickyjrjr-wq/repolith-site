@@ -42,9 +42,9 @@ export default function Hero() {
               preload="metadata"
               aria-label="Two terminal panes. Session A edits app/src/auth.ts and claims it. Session B tries the same file and is denied with A named as the holder. B runs repolith claim wait. A commits; B acquires the file and its edit lands."
             >
-              <source src="/demo.webm" type="video/webm" />
-              <source src="/demo.mp4" type="video/mp4" />
-              <img src="/demo.gif" alt="repolith demo: collision, deny, auto-resume" />
+              <source src="./demo.webm" type="video/webm" />
+              <source src="./demo.mp4" type="video/mp4" />
+              <img src="./demo.gif" alt="repolith demo: collision, deny, auto-resume" />
             </video>
           </div>
           <figcaption className="mt-3 text-sm leading-relaxed text-ink-3">

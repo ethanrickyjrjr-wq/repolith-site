@@ -12,7 +12,7 @@ export default function Nav() {
     <header className="sticky top-0 z-40 border-b border-line/70 bg-bg/80 backdrop-blur">
       <div className="mx-auto flex h-14 w-full max-w-6xl items-center gap-6 px-5 sm:px-8">
         <a href="#top" className="flex items-center gap-2.5">
-          <img src="/logo.svg" alt="" width={26} height={26} className="rounded-md" />
+          <img src="./logo.svg" alt="" width={26} height={26} className="rounded-md" />
           <span className="text-[15px] font-semibold tracking-tight">repolith</span>
           <span className="rounded border border-line px-1.5 py-px font-mono text-[10px] text-ink-3">{VERSION}</span>
         </a>

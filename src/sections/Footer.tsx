@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="border-t border-line">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-5 py-8 text-sm text-ink-3 sm:flex-row sm:items-center sm:px-8">
         <div className="flex items-center gap-2.5">
-          <img src="/logo.svg" alt="" width={20} height={20} className="rounded" />
+          <img src="./logo.svg" alt="" width={20} height={20} className="rounded" />
           <span className="text-ink-2">repolith {VERSION}</span>
           <span>· MIT © Ricky Cooper</span>
         </div>
